@@ -1,0 +1,2 @@
+This is my Selenium file upload test.
+Student: Ntokozo
